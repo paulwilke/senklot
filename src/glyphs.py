@@ -212,11 +212,10 @@ def lc_tail():
     g.add(Path().arc(cx, yt, 158, ryt, 26, 270).arc(cx, yb, 174, ryb, 90, -152)
           .caps(("x", None), ("x", None)))
     # ß
-    g = glyph("germandbls", 0xDF, 600)
+    g = glyph("germandbls", 0xDF, 525)
     L2 = 99
-    g.add(stem(L2, 0, 560),
-          Path().arc(L2 + 140, 560, 140, ASC + OV - HH - 560, 180, -90).to((L2 + 110, 396)),
-          Path().line((L2 + 110, 396), (L2 + 150, 396)).arc(L2 + 150, (396 + LB) / 2, 196, (396 - LB) / 2, 90, -112)
+    g.add(Path().line((L2, 0), (L2, 560)).arc(L2 + 140, 560, 140, ASC + OV - HH - 560, 180, -90).to((L2 + 110, 396)),
+          Path().line((L2 + 110, 396), (L2 + 150, 396)).arc(L2 + 150, (396 + LB) / 2, 196, (396 - LB) / 2, 90, -92)
           .caps(None, ("x", None)))
 
 
