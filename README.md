@@ -31,7 +31,7 @@ Note: `font-variation-settings` replaces itself as a whole. If you set it, alway
 
 ## Files
 - `fonts/Senklot[wght,BLSY,BLSX].woff2`: variable web font with all weights and both ballast axes (≈87 KB)
-- `fonts/Senklot-Italic[wght,BLSY,BLSX].woff2`: the italic counterpart (≈95 KB)
+- `fonts/Senklot-Italic[wght,BLSY,BLSX].woff2`: the italic counterpart (≈96 KB)
 - `fonts/Senklot[wght,BLSY,BLSX].ttf`, `fonts/Senklot-Italic[wght,BLSY,BLSX].ttf`: variable TTFs (desktop apps)
 - `fonts/static/Senklot-{Light,Regular,Medium,SemiBold,Bold,ExtraBold}{,Italic}.{ttf,woff2}`: 12 static fallbacks (TTF ≈40 KB, WOFF2 ≈11 KB each)
 - `fonts/senklot.css`: ready-to-use `@font-face`
